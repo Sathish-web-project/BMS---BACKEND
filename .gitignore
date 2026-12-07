@@ -1,0 +1,11 @@
+node_modules/
+dist/
+logs/
+.DS_Store
+
+# Keep secrets & local runtime data out of git
+.env
+.env*
+!.env.example
+.local-db/
+public/uploads/
